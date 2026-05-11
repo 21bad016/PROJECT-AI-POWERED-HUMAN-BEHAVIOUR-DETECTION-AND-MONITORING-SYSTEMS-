@@ -8,10 +8,10 @@ Software requirements:
    Front End          		: Html, Flask
    Back End           		: Python , OpenCV
 Modules used : 
-    Admin Module
-    User Module
-    Attendance Module  
-    Object detection
-    Hand movement Tracking(alert)
-    Motion detection
+    Admin Module,
+    User Module,
+    Attendance Module,  
+    Object detection,
+    Hand movement Tracking(alert),
+    Motion detection.
 
