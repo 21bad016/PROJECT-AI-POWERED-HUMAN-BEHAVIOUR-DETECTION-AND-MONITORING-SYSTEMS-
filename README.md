@@ -1,0 +1,2 @@
+# PROJECT-AI-POWERED-HUMAN-BEHAVIOUR-DETECTION-AND-MONITORING-SYSTEMS-
+    AI-based surveillance system using Python, OpenCV, YOLO, and TensorFlow/Keras to detect and monitor human behaviour from CCTV feeds. Used image preprocessing, object detection, motion tracking, and behaviour classification modules to identify suspicious activities in real time, reducing manual monitoring and improving security alerts.
